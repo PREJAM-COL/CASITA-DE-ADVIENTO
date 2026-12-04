@@ -63,6 +63,15 @@ window.CASITA = {
       "nota": "Te quiero babi"
     }
   ],
-  "canciones": [],
+  "canciones": [
+    { "titulo": "Abrázame muy fuerte", "enlace": "https://www.youtube.com/watch?v=_tNVEhSelH0" },
+    { "titulo": "Carmesí", "enlace": "https://www.youtube.com/watch?v=ea4ovC_B6ow" },
+    { "titulo": "Can't Help Falling in Love", "enlace": "https://www.youtube.com/watch?v=vGJTaP6anOU" },
+    { "titulo": "You Take My Breath Away", "enlace": "https://www.youtube.com/watch?v=v_wLNqUz7pM" },
+    { "titulo": "Cha Cha Cha", "enlace": "https://www.youtube.com/watch?v=sDMxQF18yvA" },
+    { "titulo": "Día tras Día", "enlace": "https://www.youtube.com/watch?v=iOCmXggrcqM" },
+    { "titulo": "Corazón", "enlace": "https://www.youtube.com/watch?v=cTn_NRZRIa8" },
+    { "titulo": "Mi bendición", "enlace": "https://www.youtube.com/watch?v=LakJahiBl2Y" }
+  ],
   "audioTacita": ""
 };
