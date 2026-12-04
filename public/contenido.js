@@ -73,5 +73,5 @@ window.CASITA = {
     { "titulo": "Corazón", "enlace": "https://www.youtube.com/watch?v=cTn_NRZRIa8" },
     { "titulo": "Mi bendición", "enlace": "https://www.youtube.com/watch?v=LakJahiBl2Y" }
   ],
-  "audioTacita": ""
+  "audioTacita": "recursos/contenido/tacita.mp3"
 };
