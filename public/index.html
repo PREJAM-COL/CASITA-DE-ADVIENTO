@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#15251f">
+<title>Nuestra casita de diciembre</title>
+<link rel="stylesheet" href="estilos.css">
+<script defer src="contenido.js"></script>
+<script defer src="casita.js"></script>
+</head>
+<body>
+<header class="bar"><span class="brand"><span aria-hidden="true">✦</span> Nuestra casita</span><button id="escribirCarta" class="ghost">Escribir carta</button><button id="afuera" class="ghost" hidden>Salir a la nieve</button></header>
+<main>
+<section id="bienvenida" aria-labelledby="titulo">
+  <div class="intro"><p class="eyebrow">DICIEMBRE · PARA MI PANQUEQUE</p><h1 id="titulo">Nuestra casita <em>de diciembre</em></h1><p>Hay una puertica para ti cada día.</p></div>
+  <div class="escena exterior">
+    <div class="nieve" aria-hidden="true"></div>
+    <div class="entrada"><button class="primario" id="entrar">Entrar a la casita <span aria-hidden="true">✦</span></button></div>
+  </div>
+</section>
+<section id="sala" hidden aria-labelledby="tituloSala">
+  <div class="intro"><p class="eyebrow" id="fecha"></p><h1 id="tituloSala" tabindex="-1">Pasa, <em>mi sumercé</em></h1><p>Toca algo de la salita para acercarte.</p></div>
+  <div class="escena interior" id="escena">
+    <div class="luces" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <button class="punto arbol" data-panel="arbol"><span aria-hidden="true">✦</span> Árbol de fotos</button>
+    <button class="punto calendario" data-panel="calendario"><span aria-hidden="true">✧</span> Calendario</button>
+    <button class="punto mesa" data-panel="mesa"><span aria-hidden="true">♡</span> Mesita</button>
+    <button class="punto disco" data-panel="disco"><span aria-hidden="true">♫</span> Tocadiscos</button>
+  </div>
+</section>
+</main>
+<dialog id="detalle" aria-labelledby="panelTitulo">
+  <div class="panel">
+    <div class="panelBar"><button id="volver" class="ghost claro" hidden>Volver</button><button id="cerrar" class="ghost claro" aria-label="Cerrar">✕</button></div>
+    <p class="eyebrow" id="panelEtiqueta"></p><h2 id="panelTitulo"></h2>
+    <div id="panelCuerpo"></div>
+  </div>
+</dialog>
+</body>
+</html>

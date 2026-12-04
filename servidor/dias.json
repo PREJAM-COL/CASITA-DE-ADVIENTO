@@ -1,0 +1,264 @@
+{
+  "1": {
+    "titulo": "Una casita para ti",
+    "carta": "Mi princesa hermosa, amor de mi vida.\n\nEl día de hoy quiero empezar teniendo este pequeño detalle. Quiero que a lo largo de todos estos días, hasta que llegue Navidad, te sientas muy querida, que te encante esto que tengo preparado y que seas muy feliz.\n\nHoy, 1 de diciembre, fue un día de hacer muchas vueltas. Desafortunadamente no pudimos hablar mucho, pero eso no quiere decir que no estés siempre en mi cabecita.\n\nPara empezar con esta aventura, quiero dar el primer paso al agradecerte porque estamos teniendo la oportunidad de compartir nuestro primer diciembre junticos. Este año estuvo lleno de bendiciones y me siento infinitamente agradecido con Dios por haberte conocido.\n\nGracias de verdad, mi princesa. No olvides que en mí siempre vas a tener a una persona que esté dispuesta a amarte tanto como lo hago. Gracias por existir y, por favor, jamás, jamás dejes de ser esa niña tan hermosa que ilumina y colorea mi vida.\n\nTe queyo.\n\n—Migue, tu sumercé",
+    "tipo": "memoria"
+  },
+  "2": {
+    "titulo": "En busca del token pirata",
+    "carta": "Amor de mi vida, mi princesa hermosa, mi crespita de mi corazón...\n\nHoy fue espectacular. Me encantó pasar el día contigo y me llena de felicidad saber que mi familia te aprecia tanto por la persona que eres. Gracias por ser una niña tan noble y tan respetuosa. Me encantó comer gomitas con gaseosa contigo. Esos planes me encantan, que vayamos caminando y echando cuentos.\n\nHoy es el segundo día de nuestra casita de adviento y definitivamente me emociona mucho todo lo que se viene. Ahorita nos vamos a buscar el token pirata JAJAJAJA. Nos vamos a divertir mucho, amor mío.\n\nTe quiero con toda mi alma. Soy el muchacho más feliz del mundo por tenerte en mi vida. Gracias por existir y gracias por sonreír de tal manera que me enamoro siempre el cienmúltuple cada día.\n\nTe ailoyuuuus\n\n—Migue, tu sumercé",
+    "tipo": "tesoro"
+  },
+  "3": {
+    "titulo": "Radio Casita",
+    "tipo": "sintoniza",
+    "carta": "",
+    "pregunta": "La radio perdió la señal. Busca la frecuencia de los panqueques.",
+    "opciones": [
+      "88.1 Villancicos de pingüinos",
+      "92.3 Panqueques al aire",
+      "105.7 Pronóstico de nieve"
+    ],
+    "correcta": 1,
+    "final": "Transmitimos para mi princesa. El pronóstico de hoy dice que hay cien por ciento de probabilidad de que Migue piense en ti."
+  },
+  "4": {
+    "titulo": "El recreo de las gomitas",
+    "tipo": "cupon",
+    "carta": "",
+    "nota": "Tú eliges las gomitas y yo pongo la gaseosa. Damos una vuelta echando cuentos y cada uno lleva una pregunta sorpresa.",
+    "aprobado": true
+  },
+  "5": {
+    "titulo": "Una postal diminuta",
+    "tipo": "postal",
+    "carta": "",
+    "nota": "A veces pienso en lo bonito que es poder contarte cualquier bobada y que la conversación termine siendo de lo mejor de mi día."
+  },
+  "6": {
+    "titulo": "Detective del desayuno",
+    "tipo": "pistas",
+    "carta": "",
+    "pistas": [
+      "Soy redondito",
+      "Me queda bien la miel",
+      "También soy tu apodo"
+    ],
+    "respuesta": "Panqueque"
+  },
+  "7": {
+    "titulo": "El museo de la casita",
+    "tipo": "coleccion",
+    "carta": "",
+    "pregunta": "Oprime cada objeto para leer su plaquita.",
+    "opciones": [
+      "Una gomita",
+      "Una tacita",
+      "Una bolita"
+    ],
+    "mensajes": [
+      "Conservada por su aporte a una caminata espectacular.",
+      "Aquí cabe el calorcito de un abrazo.",
+      "Material de fabricación: recuerdos y un poquito de brillo."
+    ]
+  },
+  "8": {
+    "titulo": "Un mensaje al revés",
+    "tipo": "sintoniza",
+    "carta": "",
+    "pregunta": "El duende escribió «OYE UQ ET» sin espacios correctos. Léelo de derecha a izquierda.",
+    "opciones": [
+      "Te extraño",
+      "Te queyo",
+      "Te espero"
+    ],
+    "correcta": 1,
+    "final": "Confirmado por el laboratorio de duendes. Te queyo."
+  },
+  "9": {
+    "titulo": "La receta imposible",
+    "tipo": "orden",
+    "carta": "",
+    "pregunta": "Arma una receta de panqueques con cariño, en ese orden.",
+    "opciones": [
+      "Mezclar con paciencia",
+      "Voltear con cuidado",
+      "Servir junticos"
+    ]
+  },
+  "10": {
+    "titulo": "Constelación de bolsillo",
+    "tipo": "coleccion",
+    "carta": "",
+    "pregunta": "Enciende las tres estrellas de tu cielo.",
+    "opciones": [
+      "La risa",
+      "La bondad",
+      "La ternura"
+    ],
+    "mensajes": [
+      "La que me hace reír hasta cuando intento ponerme serio.",
+      "La que veo en cómo tratas a los demás.",
+      "La que hace que una caminata se sienta como llegar a casa."
+    ]
+  },
+  "11": {
+    "titulo": "Una función en primera fila",
+    "tipo": "cupon",
+    "carta": "",
+    "nota": "Tú eliges una película que podamos ver en casa y yo me encargo de preparar las palomitas y buscar la cobijita.",
+    "aprobado": true
+  },
+  "12": {
+    "titulo": "Inventario de abrazos",
+    "tipo": "postal",
+    "carta": "",
+    "nota": "En el bolsillo izquierdo llevo un abrazo para cuando tengas frío. En el derecho llevo otro para cuando simplemente te provoque. Este sobre abre los dos."
+  },
+  "13": {
+    "titulo": "Buzón del futuro",
+    "tipo": "coleccion",
+    "carta": "",
+    "pregunta": "Elige qué sobre abrir primero.",
+    "opciones": [
+      "Para un día cansado",
+      "Para un día bonito",
+      "Para un día raro"
+    ],
+    "mensajes": [
+      "Respira un ratico y acuérdate de que hay alguien pensando en ti con mucho cariño.",
+      "Guárdame un pedacito de la historia para cuando volvamos a hablar.",
+      "Si hoy todo se sintió raro, podemos echar cuentos hasta encontrar algo de qué reírnos."
+    ]
+  },
+  "14": {
+    "titulo": "La clave del farol",
+    "tipo": "sintoniza",
+    "carta": "",
+    "pregunta": "El farol se enciende con la única palabra que rima con «cariño».",
+    "opciones": [
+      "Guiño",
+      "Nieve",
+      "Estrella"
+    ],
+    "correcta": 0,
+    "final": "El farol encendió. Te mando un guiño de Migue hasta donde estés."
+  },
+  "15": {
+    "titulo": "Pasa el plato",
+    "tipo": "orden",
+    "carta": "",
+    "pregunta": "Sirve la merienda en el orden de la mesa.",
+    "opciones": [
+      "Poner el plato",
+      "Apilar panqueques",
+      "Añadir miel"
+    ]
+  },
+  "16": {
+    "titulo": "Memoria de luces",
+    "tipo": "memoria",
+    "carta": "",
+    "fichas": [
+      "🎄",
+      "⭐",
+      "🎀",
+      "🍪"
+    ]
+  },
+  "17": {
+    "titulo": "Mapa de la caminata",
+    "tipo": "coleccion",
+    "carta": "",
+    "pregunta": "Explora las tres paradas de una caminata de cuentos.",
+    "opciones": [
+      "La esquina",
+      "La tiendita",
+      "El camino a casa"
+    ],
+    "mensajes": [
+      "Aquí empieza con «tengo algo que contarte».",
+      "Aquí se toma la decisión más importante: ¿cuáles gomitas?",
+      "Aquí siempre dan ganas de caminar una cuadra más."
+    ]
+  },
+  "18": {
+    "titulo": "La máquina del tiempo",
+    "tipo": "postal",
+    "carta": "",
+    "nota": "Si pudiera guardar diez segundos de diciembre, guardaría el momento en que te da risa un cuento y lo interrumpes para contarme otro."
+  },
+  "19": {
+    "titulo": "El duende olvidadizo",
+    "tipo": "pistas",
+    "carta": "",
+    "pistas": [
+      "Me pierdo fácil si me quitan mi pareja",
+      "Me ponen donde hace frío",
+      "Voy en los pies"
+    ],
+    "respuesta": "Una media navideña"
+  },
+  "20": {
+    "titulo": "La cabina de doblaje",
+    "tipo": "coleccion",
+    "carta": "",
+    "pregunta": "Toca un personaje y, si te animas, lee su línea en voz alta.",
+    "opciones": [
+      "El panqueque dramático",
+      "El pingüino serio",
+      "La estrella chismosa"
+    ],
+    "mensajes": [
+      "¡Me voltearon y aun así traje el desayuno!",
+      "Certifico que losh dosh somosh guaposh.",
+      "Se rumora que a Migue le encanta una crespita."
+    ]
+  },
+  "21": {
+    "titulo": "El interruptor de diciembre",
+    "tipo": "orden",
+    "carta": "",
+    "pregunta": "Enciende la casita siguiendo la ruta desde la entrada hasta el árbol.",
+    "opciones": [
+      "Encender el farol",
+      "Prender las luces de la sala",
+      "Iluminar la estrella"
+    ]
+  },
+  "22": {
+    "titulo": "Una caja de sonidos",
+    "tipo": "coleccion",
+    "carta": "",
+    "pregunta": "Abre cada cajita y prueba su sonido.",
+    "opciones": [
+      "Gomita",
+      "Nieve",
+      "Beso"
+    ],
+    "mensajes": [
+      "Ñam ñam.",
+      "Crac, crac, crac.",
+      "¡Muá!"
+    ]
+  },
+  "23": {
+    "titulo": "La última estrella",
+    "tipo": "sintoniza",
+    "carta": "",
+    "pregunta": "¿Qué guardaría nuestra estrella en su bolsillito?",
+    "opciones": [
+      "Un recibo",
+      "Un tornillo",
+      "Un recuerdo de los dos"
+    ],
+    "correcta": 2,
+    "final": "Estrella colocada. Gracias por hacer que este diciembre tenga tantas cosas que quiero recordar."
+  },
+  "24": {
+    "titulo": "La Navidad en un sobre",
+    "tipo": "postal",
+    "carta": "",
+    "nota": "Feliz Navidad, mi princesa. Gracias por caminar conmigo, por tus cuentos y por esa risa que me enamora el cienmúltuple. Si esta casita pudiera pedir un deseo, pediría muchas más Navidades junticos. ♡"
+  }
+}
